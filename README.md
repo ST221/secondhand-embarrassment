@@ -8,10 +8,13 @@ A phone's last 1%, in one line:
 
 > At 1% I texted my ex "I miss you," and my phone saw "Read," saw the typing dots, saw them stop, and died of secondhand embarrassment.
 
+The phone is the witness: it lives exactly long enough to see the reply not arrive.
+
 ## Run
 
 ```
 MAKEFUN_OUTPUT_DIR=out python3 main.py && cat out/entry.txt
 ```
 
-`main.py` checks that the joke is one line of at most 140 characters and writes it to `entry.txt`. It uses only the standard library.
+`main.py` checks that the joke is one line of at most 140 characters, then writes it to `entry.txt`.
+It uses only the standard library.
